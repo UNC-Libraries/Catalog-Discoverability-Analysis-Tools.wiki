@@ -1,3 +1,6 @@
+## Using the scripts
+See: [Using the scripts page](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/wiki/Using-the-scripts)
+
 ## What these scripts do
 The scripts gather data, which, when compiled/analyzed, allow us to answer the following questions for a given e-collection: 
 
