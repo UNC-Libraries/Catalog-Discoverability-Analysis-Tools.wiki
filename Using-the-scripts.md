@@ -1,4 +1,6 @@
 ## Overview of steps
+Click on link in each step to get all the details on that step.
+
 1. Prepare collection list -- this is a tab-delimited text file, with one collection per line.
 2. Run the first script with the collection list as input. This produces a list of unsuppressed (i.e. viewable in the public catalog) bib records on which to gather data.
 3. Run the second script on the bib record list. This gets some pieces of data that can only be grabbed from the ILS versions of the records. 
