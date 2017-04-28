@@ -53,5 +53,17 @@ Here's a partial view of the data returned by that URL:
 
 There is a summary and table of contents data associated with this title, but no book cover images (as of 2017-04-28). 
 
+Here is the URL for the record with ICE TOC data that we looked at above: 
+
+http://syndetics.com/index.aspx?isbn=9781782204459&oclc=EBL4767643&upc=/XML.XML&client=ncchapelh
+
+We'd use this data to render a nicely formatted table of contents on the full record page if a user looks at this record. This data also includes the URIs for small, medium, and large book cover images, so we can display those for this title. 
+
 ### Results
 The resulting file (output_file.csv) can then be analyzed in Microsoft Excel or imported into a Microsoft Access database.
+
+The third script gathers **a lot** of pieces of data, so the image below is only a partial view of its output: 
+
+![Script 3 output](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/blob/master/images/script_3_output.png)
+
+For the meaning of the different column headings in this file, try searching for the column name in [the script](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/blob/master/endeca_parser_syn_checker.py). The column headers largely follow the variable names, and there are some comments explaining what piece of data is actually being retrieved. 
