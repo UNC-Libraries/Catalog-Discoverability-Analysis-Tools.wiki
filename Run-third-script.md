@@ -12,7 +12,7 @@ URL pattern for the Endeca full record XML:
 
 Specific Endeca full record XML URL: 
 
-`http://search.lib.unc.edu/search?R=UNCb7149322&output-format=xml&record-options=include-record-facets`
+http://search.lib.unc.edu/search?R=UNCb7149322&output-format=xml&record-options=include-record-facets
 
 Here is an example of the data returned by the previous URL: 
 
