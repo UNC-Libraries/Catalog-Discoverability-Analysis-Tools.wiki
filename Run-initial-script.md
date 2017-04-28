@@ -17,3 +17,11 @@ path/to/collection_list_file_bibs.csv
 ```
 
 * Before it exits, the script outputs to the screen the total number of records it identified. This should correspond to the number of lines in the output file. If you are evaluating a very large number of collections or some very large collections, you may want to split the output file created by this script into smaller files of <200,000 lines. The subsequent scripts would then be run on the smaller files. 
+
+The output of this script will look something like: 
+
+![Initial script output](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/blob/master/images/script_1_output.png)
+
+* Column A = collection shortcut code
+* Column B = bib record number
+* Column C = unique id referring to a bib record as a member of a specific collection
