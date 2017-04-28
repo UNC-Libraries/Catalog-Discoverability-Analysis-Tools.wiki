@@ -3,13 +3,25 @@ First, rename the output file from the second Perl script to input_file.csv
 
 For each record listed in input_file.csv, this third script grabs data from: 
 * the Endeca XML web services API for the full record view
-* a series of calls to the Syndetics API
+* a series of calls to the Syndetic Solutions API
 
-Format for the Endeca full record XML: 
+### Endeca web services API call
+URL pattern for the Endeca full record XML: 
 
-http://search.lib.unc.edu/search?R=UNC{{BNUM}}&output-format=xml&record-options=include-record-facets
+`http://search.lib.unc.edu/search?R=UNC{{BNUM}}&output-format=xml&record-options=include-record-facets`
 
-URL format for the Syndetics API:
+Specific Endeca full record XML URL: 
+
+`http://search.lib.unc.edu/search?R=UNCb7149322&output-format=xml&record-options=include-record-facets`
+
+Here is an example of the data returned by the previous URL: 
+
+![Endeca web services API partial output](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/blob/master/images/endeca_ws_output.png)
+
+The first `Syndetics-ISBN` element in the returned data is identified and used to build the Syndetic Solutions API URL as shown below. If present in the record, `OCLC-Number` and `UPC` elements can also be extracted and plugged into the Syndetic Solutions URL. 
+
+### Syndetic Solutions API call
+URL pattern for the Syndetics API:
 
 http://syndetics.com/index.aspx?isbn={{ISBN}}&oclc={{OCLCnumber}}&upc={{UPC}}/XML.XML&client=ncchapelh
 
