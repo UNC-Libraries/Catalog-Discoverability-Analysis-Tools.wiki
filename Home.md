@@ -1,3 +1,8 @@
+# Catalog Discoverability Analysis Tools documentation
+Authors: 
+* Libby Wilcher
+* Kristina Spurgin
+
 ## Using the scripts
 See: [Using the scripts page](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/wiki/Using-the-scripts)
 
