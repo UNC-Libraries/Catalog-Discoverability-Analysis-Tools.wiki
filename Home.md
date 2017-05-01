@@ -3,6 +3,9 @@ Authors:
 * Libby Wilcher
 * Kristina Spurgin
 
+## Get the scripts
+https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools
+
 ## Using the scripts
 See: [Using the scripts page](https://github.com/UNC-Libraries/Catalog-Discoverability-Analysis-Tools/wiki/Using-the-scripts)
 
